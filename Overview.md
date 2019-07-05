@@ -11,7 +11,7 @@ ENTRADA delivers such performance due to two major features:
 
 Please refer to our [research paper](https://www.sidnlabs.nl/downloads/sidn-noms2016_EN.pdf) for more details, a comparison to existing solutions, and a performance evaluation.  
 
-##Features
+## Features
 
 * Performance: analyse the equivalent of 52 TB of pcap under 3.5 minutes data in a small 6 data-node cluster (4 Hadoop data processing nodes).  
 * Interface: benefit from easy SQL statements to  your data  
