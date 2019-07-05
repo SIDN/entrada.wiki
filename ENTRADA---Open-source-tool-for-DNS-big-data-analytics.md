@@ -1,5 +1,3 @@
-# ENTRADA - Open source tool for DNS big-data analytics
-
 ## Performance
 
 Analyze the Parquet data equivalent of about 50 terabytes of pcap data in under 3.5 minutes with a small 4 data-node cluster. Read the performance evaluation in our [research paper](https://www.sidnlabs.nl/downloads/sidn-noms2016_EN.pdf)
@@ -24,10 +22,10 @@ View real-time process and network data metrics with Graphite and Grafana dashbo
 
 Automatic conversion to a columnar data format with efficient compression and encoding schemes is used to optimize the data volume and query performance.
 
-# Privacy
+## Privacy
 
 The ENTRADA [privacy framework](https://www.sidnlabs.nl/downloads/whitepapers/SIDN_Labs_Privacyraamwerk_Position_Paper_V1.4_ENG.pdf) integrates the legal, technical and organisational aspects of privacy management
 
-# Support
+## Support
 
 Availability of multiple support channels for users and developers. Contact us for any questions about support.
