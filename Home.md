@@ -1,7 +1,7 @@
 ## ENTRADA   Open source tool for DNS big data analytics
 
 * **Performance**  
-Analyze the Parquet data equivalent of about 50 terabytes of pcap data in under 3.5 minutes with a small 4 data-node cluster. Read the performance evaluation in our [research paper](https://www.sidnlabs.nl/downloads/sidn-noms2016_EN.pdf)
+Analyze the equivalent of about 50 terabytes of pcap data in less than 3.5 minutes using a small 4 data-node cluster. Read the performance evaluation in our [research paper](https://www.sidnlabs.nl/downloads/sidn-noms2016_EN.pdf)
 
 * **Analytics**  
 Use an efficient columnar data format with a massively parallel SQL query engine for low latency and high concurrency analytic queries.
