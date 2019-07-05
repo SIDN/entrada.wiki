@@ -2,6 +2,6 @@
 
 * [[Home|Home]]
 
-# About
+* [[Configuration|Configuration]]
 
 * [[About|About]]
