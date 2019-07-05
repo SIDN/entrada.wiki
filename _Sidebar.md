@@ -1,4 +1,4 @@
 ## Overview  
-* [[Home|Home]]
+[[Home|Home]]
 
 ## About
