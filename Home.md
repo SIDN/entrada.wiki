@@ -1,5 +1,9 @@
 ## ENTRADA   Open source tool for DNS big data analytics
 
+* **Query Engine**  
+
+Support for Apache Impala and Amazon Athena SQL as query engine.  
+
 * **Storage**  
 Conversion from pcap format to [Apache Parquet](https://parquet.apache.org/) columnar format with efficient compression and encoding schemes is used to optimize the data volume and query performance.
 
