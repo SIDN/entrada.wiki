@@ -6,4 +6,6 @@
 
 * [[Configuration|Configuration]]
 
+* [[Monitoring|Monitoring]]
+
 * [[About|About]]
