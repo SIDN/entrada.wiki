@@ -6,6 +6,8 @@
 
 * [[Configuration|Configuration]]
 
+* [[Data model|Data model]]
+
 * [[Monitoring|Monitoring]]
 
 * [[Capture data|Capture data]]
