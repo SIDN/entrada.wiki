@@ -1,7 +1,56 @@
-ENTRADA will send metrics about internal processes and the processed DNS data to Graphite.  
-For visualization of these metrics we recommend [Grafana](https://wwww.grafana.org)
+# Metrics
 
-## Graphite
+ENTRADA will send metrics about internal processes and the processed DNS data to Graphite.  
+For visualisation of these metrics we recommend [Grafana](https://wwww.grafana.org)  
+
+The ENTRADA process generates lots of metrics during the processing of DNS and ICMP data. Metrics have the form of simple key/value pairs. The key is a unique metric name and the value is a counter value. The metrics can only be sent to a Graphite monitoring server. See [Graphite](http://graphite.wikidot.com/) for more information.
+
+By default metric values are aggregated in 10 second buckets by ENTRADA, before they are sent to Graphite.
+
+Metrics use a naming schema which starts with a configurable prefix and is followed with the name server name. If the name server name contains any dots then these are replaced by underscores, otherwise Graphite assumes a tree structure when there is none.
+The following example show the dns.request metric with the prefix "entrada" and the name sever name "ns.dns.nl".
+
+````
+ entrada.ns1_dns_nl.dns.request.ns.ns.dns.nl
+````
+
+The dynamic prefix is configured using the Docker Composer variables, the name server name is determined by the pcap filename format.
+
+## DNS metrics  
+DNS metrics use the timestamp of the packet inside the pcap file, and not the timestamp of the time the packet was processed by ENTRADA.  
+
+
+| Metric name        | Description   |
+| ------------- |:------------- |
+| dns.query | \# of received queries |
+| dns.response | \# of received responses |
+| dns.request.qtype | count per qtype |
+| dns.request.rcode | count per rcode |
+| dns.request.opcode | count per opcode |
+
+## Network metrics  
+DNS metrics use the timestamp of the packet inside the pcap file, and not the timestamp of the time the packet was processed by ENTRADA.  
+
+| Metric name        | Description   |
+| ------------- |:------------- |
+| tcp | \# request via TCP |
+| udp | \# request via UDP |
+| ip.4 | \# request via IPv4 |
+| ip.6 | \# request via IPv6 |
+| geo.country| count per country |
+
+## Processor metrics  
+Processor metrics use the timestamp of the time the data was processed by ENTRADA. 
+
+| Metric name        | Description   |
+| ------------- |:------------- |
+| processor.pcap | \# pcap files processed |
+| processor.packet | \# network packets processed |
+| processor.dns.query | \# DNS queries processed |
+| processor.dns.response | \# DNS responses processed |
+| processor.packet.purged | \# Expired packets purged |
+
+# Graphite
 
 Installation instructions for Graphite can be found [here](https://graphite.wikidot.com/installation)
 
@@ -20,11 +69,11 @@ aggregationMethod = sum
 ```
 
 
-## Grafana
+# Grafana
 
 Installation instructions for Graphite can be found [here](http://docs.grafana.org/installation/)  
 
-## Add additional metrics
+## Additional metrics
 ENTRADA generates a set of metrics, additional metrics can be sent to Graphite by querying the database and
 sending the results to the Graphite server.
 
