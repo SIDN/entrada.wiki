@@ -23,35 +23,23 @@ of data queried.
 
 This all the depends on the type SQL query and the volume of data that is to be analyzed. For relatively simple queries using a couple of billion rows, expect to get a result within a few seconds to a couple of minutes (using a small cluster of 4 data nodes). For more detailed questions about performance please contact us.
 
-### Can ENTRADA be scaled out?
-
-Yes, because ENTRADA is built on top of Hadoop it is very easy to scale out by adding more Hadoop nodes to the cluster to increase compute and storage capacity. Adding more harddrives to existing nodes is also possible if storage is the bottleneck.
-
 ### Can i also use other Query engines?
 
 Yes, you can also use [Apache Spark](http://spark.apache.org/) to query the generated Parquet files.
 
 ### What network protocols can ENTRADA handle?
 
-Currently only the IP, TCP, UDP, DNS and ICMP protocols are supported.
-
-### Can ENTRADA be made highly available?
-
-Yes, ENTRADA is built on top of Hadoop which has high availability features.
-
-### What language is ENTRADA written in?
-
-The ENTRADA components used for converting network data are written in Java, the workflow used to tie everything together is done with Bash shell scripts.
+Currently IP, TCP, UDP, DNS and ICMP protocols are supported.
 
 ### Who developed ENTRADA?
 
-ENTRADA was initially started by [SIDN Labs](https://www.sidnlabs.nl), the R&D team of [SIDN](https://www.sidn.nl), the domainname registry for the .nl ccTLD. At SIDN Labs ENTRADA is used to analyze DNS network data, the SIDN Labs DNS database currently holds over 100 billion rows.
+ENTRADA was initially started by [SIDN Labs](https://www.sidnlabs.nl), the research team of [SIDN](https://www.sidn.nl), the domain name registry for the .nl ccTLD. 
 
-### What license is ENTRADA released under?
+### What license is ENTRADA released under? 
 
-Most ENTRADA components are released under the [GNU GENERAL PUBLIC LICENSE version 3](http://www.gnu.org/licenses/gpl-3.0.en.html) license. The pcaplib4java project is based on code which is originally developed at [RIPE NCC](https://github.com/RIPE-NCC/hadoop-pcap) as a Hadoop PCAP library. This library uses the [GNU LESSER GENERAL PUBLIC LICENSE version 3](http://www.gnu.org/licenses/lgpl-3.0.en.html) license. Under LGLP a derived work such as the pcaplib4java project inherits the LGPL license.
+ENTRADA is released under the [GNU GENERAL PUBLIC LICENSE version 3](http://www.gnu.org/licenses/gpl-3.0.en.html) license. 
 
-### Attribution
+### Attribution  
 
 When building a product or service using ENTRADA, we kindly request that you include the following attribution text in all advertising and documentation.
 
@@ -64,9 +52,9 @@ This product includes ENTRADA created by <a href="https://www.sidnlabs.nl">SIDN 
 
 Yes, please contact us for questions about support.  
 
-### Is there any monitoring?
+### Is there any monitoring available?
 
-Yes, metrics are gathered when network data is processed, these metrics can be analyzed with [Graphite](http://graphite.wikidot.com/) and [Grafana](/docs/visualization/grafana/).
+Yes, metrics are gathered when data is processed, these metrics can be analysed using [Graphite](http://graphite.wikidot.com/) and [Grafana](https://grafana.com).
 
 ### Can I change the timezone? Why is everything in UTC?
 
