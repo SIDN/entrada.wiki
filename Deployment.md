@@ -44,3 +44,4 @@ use it when evaluating or testing ENTRADA functionality.
 ## PostgresSQL
 [PostgreSQL](https://www.postgresql.org/) should be used when ENTRADA is deployed in a production environment.  
 
+
