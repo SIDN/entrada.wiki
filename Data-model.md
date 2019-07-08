@@ -98,7 +98,7 @@ The table below contains all available columns, the protocol indicates the netwo
 | q\_ra  | DNS | request    | RA flag from request header |  
 | q\_ad  | DNS | request    | AD flag from request header  |  
 | q\_rcode  | DNS | request    |  RCODE flag from request header |  
-| pub_resolver   | DNS | request    | Public resolver used  |   
+| pub_resolver   | DNS | request    | Public resolver used e.g. Google, OpenDNS ... |   
 | req_len   | DNS |  request  | Request bytes |   
 | res_len   | DNS |  response   | Response bytes  |   
 | tcp_hs_rtt   | TCP |  META   | RTT of TCP handshake |   
@@ -177,7 +177,7 @@ Data in column names starting with "orig_" is extracted from the payload of ICMP
 | server\_location | META  |request  | location of the anycast node, only if anycast encoding is used for the file input directory  |
 | pcap\_file   | DNS | request    |name of the input pcap file  |   
 | query\_ts  | DNS | request timestamp   | packet timestamp  |  
-| ip_pub_resolver   | DNS | request    | public resolver used  |   
+| ip_pub_resolver   | DNS | request    | public resolver used e.g. Google, OpenDNS ... |   
 | year   | META | query    | year part of timestamp   |   
 | month   | META | query    | month part of timestamp   |   
 | day   | META | query    | day part of timestamp   |   
