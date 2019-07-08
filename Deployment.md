@@ -6,8 +6,7 @@ ENTRADA can be deployed using Docker, pull the docker image from Docker hub.
 
 ```
 
-Use one of the example [Docker Compose scripts](https://github.com/SIDN/entrada/tree/master/docker-compose)  
-Modify the environment variables for hostnames and filesystem paths to fit your requirements and then start the container.  
+Use one of the example [Docker Compose scripts](https://github.com/SIDN/entrada/tree/master/docker-compose) and modify the environment variables for hostnames and filesystem paths to fit your requirements and then start the container.  
 
 
 ```
@@ -17,7 +16,7 @@ Modify the environment variables for hostnames and filesystem paths to fit your 
 
 # Mode
 
-ENTRADA support multiple modes of operation, there are example docker-compose files for each mode.  
+ENTRADA support multiple modes of operation, there are example [Docker Compose](https://github.com/SIDN/entrada/tree/master/docker-compose) files for each mode.  
 
 ## Local  
 In `local` mode all input and output directories must be local and no SQL-engine is used.  
