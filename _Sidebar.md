@@ -8,4 +8,6 @@
 
 * [[Monitoring|Monitoring]]
 
+* [[FAQ|FAQ]]
+
 * [[About|About]]
