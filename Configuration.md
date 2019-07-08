@@ -1,8 +1,11 @@
+Configuration OF ENTRADA options is done using by adding environment options to the Docker Compose file.  
 
-# AWS S3 and Athena
+# General  
 
-# Hadoop HDFS and Impala
+# AWS S3 and Athena  
 
-# Local
+# Hadoop HDFS and Impala  
+
+
 
 
