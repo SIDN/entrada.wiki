@@ -1,5 +1,5 @@
 
-ENTRADA can be deployed using Docker, pull the docker image from Docker hub.  
+ENTRADA can be deployed using Docker, pull the [docker image](https://cloud.docker.com/u/sidnlabs/repository/docker/sidnlabs/entrada/) from Docker hub.  
 
 ```
    docker pull sidnlabs/entrada:<tag>
