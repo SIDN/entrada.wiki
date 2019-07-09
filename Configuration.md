@@ -69,6 +69,8 @@ The database partition for the current day is not compacted until the next day +
 
 Option | Default | Required | Description
 --- | --- | --- | --
+AWS_ACCESS_KEY_ID | - | Y | Secret AWS access key id
+AWS_SECRET_KEY | - | Y | Secret AWS access key
 AWS_BUCKET | - | Y | S3 bucket that should be created by ENTRADA
 AWS_ENCRYPTION | true | N | Use S3 encryption
 CLOUD_AWS_STACK_AUTO | false | N | Disable Spring Boot Cloudformation in Spring Cloud AWS
