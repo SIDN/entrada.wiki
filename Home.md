@@ -21,8 +21,7 @@ View real-time process and network data metrics with Graphite and Grafana dashbo
 The ENTRADA [privacy framework](https://www.sidnlabs.nl/downloads/yBW6hBoaSZe4m6GJc_0b7w/2211058ab6330c7f3788141ea19d3db7/SIDN_Labs_Privacyraamwerk_Position_Paper_V1.4_ENG.pdf) integrates the legal, technical and organisational aspects of privacy management
 
 * **Support**  
-Contact us for any questions about support.
-
+Contact us for any questions about support.  
 
 ![DNS Performance dashboard](https://github.com/SIDN/entrada/blob/master/dashboard/ENTRADA-2.O-DNS-Performance.png)
-
+Screenshot of the DNS Performance dashboard
