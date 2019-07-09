@@ -16,6 +16,10 @@ The following example show the dns.request metric with the prefix "entrada" and 
 
 The dynamic prefix is configured using the Docker Composer variables, the name server name is determined by the pcap filename format.
 
+
+![](https://github.com/SIDN/entrada/blob/master/dashboard/ENTRADA-2.0-DNS-Statistics.png)
+
+
 ## DNS metrics  
 DNS metrics use the timestamp of the packet inside the pcap file, and not the timestamp of the time the packet was processed by ENTRADA.  
 
