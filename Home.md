@@ -1,5 +1,7 @@
 ## ENTRADA  - open source tool for DNS big data analytics
 
+_**ENhanced Top-level domain Resilience through Advanced Data Analysis**_
+
 * **Query Engine**  
 Support for Apache Impala and Amazon Athena SQL as query engine.  
 
