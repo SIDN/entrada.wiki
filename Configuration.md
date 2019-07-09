@@ -1,22 +1,11 @@
 Configuration OF ENTRADA options is done using by adding environment options to the Docker Compose file.  
 Most of the options have sensible defaults and do not need to be changed.  
 
-To get started with ENTRADA make sure to configure the required options for the selected mode of operation.  
+## Filesystem
 
-# Required options for each mode
-
-## Local  
-
-
-
-## AWS S3 and Athena  
-
-## Hadoop HDFS and Impala  
-
-# Overview  
-This is an overview of all available options.
-
-## Filesystem paths
+When running using Docker, these paths refer to internal container location. Use the docker-composer `volumes` 
+section to map an internal container location to location on the host running the container.  
+When a path is allowed to be on S3 or HDFS is must start with the scheme prefix, e.g. s3://
 
 Option | Default | HDFS | S3 | Local | Description
 --- | --- | --- | --- | --- | ---
@@ -124,7 +113,6 @@ MANAGEMENT_METRICS_EXPORT_GRAPHITE_PREFIX | entrada | N | Prefix for all metrics
 MANAGEMENT_METRICS_ENABLE_JVM | true | N | enable JVM metrics
 MANAGEMENT_METRICS_ENABLE_PROCESS | true | N | enable process metrics
 MANAGEMENT_METRICS_ENABLE_SYSTEM| true | N | enable system metrics
-
 MANAGEMENT_METRICS_ENABLE_TOMCAT| false | N | enable Tomcat metrics
 MANAGEMENT_METRICS_ENABLE_HIKARICP| false | N | enable Hikari metrics
 MANAGEMENT_METRICS_ENABLE_JDBC| false | N | enable JDBC metrics
