@@ -24,4 +24,5 @@ The ENTRADA [privacy framework](https://www.sidnlabs.nl/downloads/yBW6hBoaSZe4m6
 Contact us for any questions about support.
 
 
-![](https://github.com/SIDN/entrada/blob/master/dashboard/ENTRADA-2.O-DNS-Performance.png)
+![DNS Performance dashboard](https://github.com/SIDN/entrada/blob/master/dashboard/ENTRADA-2.O-DNS-Performance.png)
+
