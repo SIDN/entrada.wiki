@@ -18,7 +18,7 @@ A data model designed for DNS/IP/TCP/UDP/ICMP network data enabling fast analyti
 View real-time process and network data metrics with Graphite and Grafana dashboards. Visualising ENTRADA processes and ingested network data
 
 * **Privacy**  
-The ENTRADA [privacy framework](https://www.sidnlabs.nl/downloads/whitepapers/SIDN_Labs_Privacyraamwerk_Position_Paper_V1.4_ENG.pdf) integrates the legal, technical and organisational aspects of privacy management
+The ENTRADA [privacy framework](https://www.sidnlabs.nl/downloads/yBW6hBoaSZe4m6GJc_0b7w/2211058ab6330c7f3788141ea19d3db7/SIDN_Labs_Privacyraamwerk_Position_Paper_V1.4_ENG.pdf) integrates the legal, technical and organisational aspects of privacy management
 
 * **Support**  
 Contact us for any questions about support.
