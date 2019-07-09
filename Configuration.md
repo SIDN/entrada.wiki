@@ -88,7 +88,9 @@ ATHENA_OUTPUT_EXPIRATION | 2 | N | How many days to keep Athena query results on
 ATHENA_LOG_LEVEL | 4 | N | Athena log level
 ATHENA_LOG_PATH | /entrada/data/work/athena_logs | N | location of log files
 
-`CLOUD_AWS_CREDENTIALS_USEDEFAULTAWSCREDENTIALSCHAIN` for more info see [Spring Cloud docs](HTTPS://CLOUD_SPRING_IO/SPRING_CLOUD_STATIC/SPRING_CLOUD_AWS/2_0_0_RELEASE/MULTI/MULTI__BASIC_SETUP_HTML#_CONFIGURING_CREDENTIALS)  
+See [Managing Access Keys for IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html) for how to create AWS Access keys for IAM users.  
+
+For more information about the CLOUD_AWS_\* options, see [Spring Cloud docs](HTTPS://CLOUD_SPRING_IO/SPRING_CLOUD_STATIC/SPRING_CLOUD_AWS/2_0_0_RELEASE/MULTI/MULTI__BASIC_SETUP_HTML#_CONFIGURING_CREDENTIALS)  
 
 Athena logging, will only be enabled when `LOGGING_LEVEL_NL_SIDNLABS` is set to debug level.  
 
