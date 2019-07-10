@@ -63,6 +63,8 @@ Each server sub-directories can have format <ns>_<anycast_site>, the ns and anyc
 - none: no action taken 
 
 The database partition for the current day is not compacted until the next day + `ENTRADA_PARQUET_COMPACTION_AGE`  
+  
+  
 
 
 ## AWS 
@@ -95,6 +97,9 @@ For more information about the CLOUD_AWS_\* options, see [Spring Cloud docs](HTT
 Athena logging, will only be enabled when `LOGGING_LEVEL_NL_SIDNLABS` is set to debug level.  
 
 ## Hadoop 
+
+When using Hadoop make sure the core-site.xml and hdfs-site.xml are available in the conf directory.  
+And if Kerberos authentication is used, also make sure krb5.conf and jaas.conf are also in the conf directory.  
 
 Option | Default | Required | Description
 --- | --- | --- | --
