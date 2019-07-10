@@ -41,7 +41,7 @@ There is support for both PostgreSQL and H2,
 use it when evaluating or testing ENTRADA functionality.
 
 
-## PostgresSQL
+## PostgreSQL
 [PostgreSQL](https://www.postgresql.org/) should be used when ENTRADA is deployed in a production environment.  
 
 
