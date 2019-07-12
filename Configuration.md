@@ -115,11 +115,11 @@ The Impala JDBC connection URL is created automatically based on the the above o
 
 ## METRICS 
 
-Metrics are disabled by default, use `MANAGEMENT_METRICS_ENABLE` to enable metrics.  
+Metrics are disabled by default, use `MANAGEMENT_METRICS_EXPORT_GRAPHITE.ENABLED` to enable metrics.  
 
 Option | Default | Required | Description
 --- | --- | --- | --
-MANAGEMENT_METRICS_ENABLE | false | N | Enable metrics
+MANAGEMENT_METRICS_EXPORT_GRAPHITE.ENABLED | false | N | Enable metrics
 MANAGEMENT_METRICS_EXPORT_GRAPHITE_HOST | - | Y | Graphite hostname
 MANAGEMENT_METRICS_EXPORT_GRAPHITE_PREFIX | entrada | N | Prefix for all metrics
 MANAGEMENT_METRICS_ENABLE_JVM | true | N | enable JVM metrics
