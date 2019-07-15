@@ -43,7 +43,7 @@ Script |Database | Mode | Description
 
 # Supported modes
 
-ENTRADA support multiple modes of operation, there are example [Docker Compose](https://github.com/SIDN/entrada/tree/master/docker-compose) files for each mode.  
+ENTRADA supports multiple modes of operation
 
 ## Local  
 In `local` mode all input and output directories must be local and no SQL-engine is used.  
