@@ -54,8 +54,9 @@ ENTRADA_PARQUET_COMPACTION_ENABLED | true | N | Enable Parquet file compaction
 ENTRADA_PARQUET_COMPACTION_INTERVAL | 5 | N | Interval between checks if compaction is required
 ENTRADA_PARQUET_COMPACTION_AGE | 120 | N | Minimal time a partition is not written to before it can be compacted
 
-The values in ENTRADA_NAMESERVERS must be sub-directories in the input directory.  
-Each server sub-directories can have format <ns>_<anycast_site>, the ns and anycast_site parts will be extracted and save with the DNS data.  
+The ENTRADA_NAMESERVERS option must contain the name server sub-directories in the input directory.  
+ENTRADA expects the input directory to contain a sub-directory for each name server. 
+Each name server sub-directory should use the following format `<ns>_<anycast_site>`, the `ns` and `anycast_site` parts will be extracted and the `ns` part will be used to partition the Parquet data on name server name. The `anycast_site` part will be saved in the `server_location` columns in the dns table.  
 
 `ENTRADA_PCAP_ARCHIVE_MODE` can be any of:  
 - archive: move pcap file to acchive location
