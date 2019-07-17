@@ -1,12 +1,21 @@
-ENTRADA can handle DNS/IP/TCP/UDP/ICMP network traffic data, it is possible to add support for other network protocols by adding additional network decoder(s) and database table(s). The capture process is however not a part of ENTRADA. To create pcap files containing network data the following example script can be used.  
+# PCAP
+Capture DNS-data using the [PCAP-format](https://wiki.wireshark.org/Development/LibpcapFileFormat), e.g. using the [tcpdump](https://www.tcpdump.org/) utility. The files can be compressed using one of the following compression algorithms:
+- [gzip](https://en.wikipedia.org/wiki/Gzip)
+- [xz](https://en.wikipedia.org/wiki/Xz)
 
-Use this script to capture network data into files where each contains 5 minutes of data.
-The current script captures DNS traffic for both TCP and (fragmented) UDP.
-The `ip[6:2] & 0x1fff != 0` part checks if it is an fragmented UDP packet. The second packet for a fragmented request does not contain a header with portnumber.
+The PCAP-file extension must end with one of the following:
+- .pcap (no compression)
+- .pcap.gz (gzip compression)
+- .pcap.xz (xz compression)
+
+# Creating a PCAP-file
+To create PCAP files containing network data the following example script can be used to capture data, each file will contain 5 minutes of data. Make sure that you do not create files that are too big, don't create files bigger as 500MB. Larger files can cause the memory usage of ENTRADA to increase.  
+
+The example script captures DNS traffic for both TCP and (fragmented) UDP.
+The `ip[6:2] & 0x1fff != 0` part checks if it is a fragmented UDP packet. The second packet for a fragmented request does not contain a header with port number.
 The PCAP decoder logic expects that PCAP files are compressed with gzip and have the following filename format \<filename\>.pcap.gz
 
-Modify the HOST\_V4 and HOST\_V6 variables so they contain the IP addresses of the server receiving the network traffic. If no IPv6 address is available
-then remove all HOST\_V6 references or use a dummy address. Change the HOSTNAME\_PREFIX variable to match the hostname of the server.
+Modify the HOST\_V4 and HOST\_V6 variables to contain the IP addresses of the name server. If no IPv6 address is available then remove all HOST\_V6 references or use a dummy address. Change the HOSTNAME\_PREFIX variable to match the hostname of the server.
 
 ```
 #!/usr/bin/env bash
