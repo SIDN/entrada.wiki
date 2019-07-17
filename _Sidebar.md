@@ -6,13 +6,13 @@
 
 * [[Configuration|Configuration]]
 
+* [[Capture data|Capture data]]
+
 * [[Data model|Data model]]
 
 * [[Query examples|Query examples]]
 
 * [[Monitoring|Monitoring]]
-
-* [[Capture data|Capture data]]
 
 * [[Media|Media]]
 
