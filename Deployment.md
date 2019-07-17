@@ -29,6 +29,10 @@ testing and evaluating of ENTRADA.
 13. Copy the [sample pcap-file](https://github.com/SIDN/entrada/blob/master/samples/sidnlabs-tcp.pcap) to $ENTRADA_HOME/input/test-ns
 14. Watch the log file to see if the sample pcap file is found and processed, and after it has been processed use [Athena](https://eu-west-1.console.aws.amazon.com/athena/home?region=eu-west-1#query) to check if any data has been added to the `entrada.dns` table, A single row should have been added to the table.
 
+**NOTE**  
+ENTRADA expects the input directory to contain a sub-directory for each name server. 
+Each name server sub-directory should use the following format `<ns>_<anycast_site>`, the `ns` and `anycast_site` parts will be extracted and the `ns` part will be used to partition the Parquet data on name server name. The `anycast_site` part will be saved in the `server_location` columns in the dns table.  
+
 ## Other
 There are also example scripts for the following combinations.
 
