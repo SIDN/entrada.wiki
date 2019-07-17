@@ -84,7 +84,7 @@ AWS_UPLOAD_PARALLELISM | 10 | N | \# of threads to use when uploading to S3
 AWS_UPLOAD_UPLOAD_STORAGE_CLASS | STANDARD_IA | N | S3 storage class for generated Parquet files
 AWS_UPLOAD_ARCHIVE_STORAGE_CLASS | STANDARD_IA | N | S3 storage class for archived pcap files
 ATHENA_WORKGROUP | primary | N | Athena workgroup to use
- ATHENA_DRIVER_NAME | com.simba.athena.jdbc.Driver | N | Driver class name
+ATHENA_DRIVER_NAME | com.simba.athena.jdbc.Driver | N | Driver class name
 ATHENA_URL | jdbc:awsathena://AwsRegion=${cloud.aws.region.static} | N | JDBC connection url
 ATHENA_OUTPUT_LOCATION | s3://${aws.bucket}/entrada-athena-output/ | N | Location for Athene results
 ATHENA_OUTPUT_EXPIRATION | 2 | N | How many days to keep Athena query results on S3
@@ -113,6 +113,25 @@ KERBEROS_REALM | - | N | Kerberos REALM (when KRB is used)
 KERBEROS_KEYTAB  | - | N | Kerberos KEYTAB file (when KRB is used)
 
 The Impala JDBC connection URL is created automatically based on the the above option values.  
+
+
+## IP database
+ENTRADA will lookup the AS-number and Geographical location (country) for each source IP-address.
+This information is supplied by [Maxmind](https://www.maxmind.com/en/home), ENTRADA will
+automatically download the free Maxmind databases during startup.  
+
+If you have a paid subscription for Maxmind then you can configure the license key using the `GEOIP_MAXMIND_LICENSE_KEY` option.
+
+Option | Default | Required | Description
+--- | --- | --- | --
+GEOIP_MAXMIND_AGE_MAX | 30 | Y | if days since last update database > x then update
+GEOIP_MAXMIND_URL_COUNTRY | free URL | Y | URL to country db.
+GEOIP_MAXMIND_URL_ASN | free URL | Y | URL to ASN db.
+GEOIP_MAXMIND_URL_COUNTRY_PAID | subscription URL | Y | URL to paid country db.
+GEOIP_MAXMIND_URL_ASN_PAID | subscription URL | Y | URL to paid ASN db.
+GEOIP_MAXMIND_LICENSE_KEY | - | N | License key
+
+The default is to download the free Maxmind databases, if you have a paid Maxmind subscription you have to provide the license key using the `GEOIP_MAXMIND_LICENSE_KEY` option. ENTRADA will then download and use the paid version.  
 
 ## METRICS 
 
