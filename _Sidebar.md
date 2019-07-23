@@ -2,6 +2,8 @@
 
 * [[Home|Home]]
 
+* [[Upgrade|Upgrade]]
+
 * [[Deployment|Deployment]]
 
 * [[Configuration|Configuration]]
