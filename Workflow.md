@@ -1,6 +1,7 @@
-There are 2 main workflows that are executed at regular intervals:
+There are 3 main workflows that are executed at regular intervals:
 - Processing workflow
 - Compaction workflow
+- Maintenance workflow
 
 The ENTRADA container should be running all the time as a server process, the built-in scheduler will execute the workflows.  
 
@@ -51,4 +52,9 @@ This workflow has the following steps:
 1. Refresh database metadata.
 
 During the time between deleting the partition data and moving the new Parquet files to the partition and updating the metadata, there is a small window where the database is not consistent. Executing a SQL-query at this time, using the partition being compact, will result in an error because the data files cannot be found.  
+
+
+# Maintenance workflow
+
+The maintenance workflow is used to cleanup the database at regular intervals, to prevent the database from getting too big.  
 
