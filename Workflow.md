@@ -1,8 +1,12 @@
+There are 2 main workflows that are executed at regular intervals:
+- Processing workflow
+- Compaction workflow
 
+The ENTRADA container should be running all the time as a server process, the built-in scheduler will execute the workflows.  
 
 # Processing workflow
 
-The ENTRADA container should be running all the time as a server process. Every 60s ENTRADA will run the "processing" workflow and go through the following steps for each configured name server. 
+Every 60s ENTRADA will run the "processing" workflow and go through the following steps for each configured name server. 
 
 1. Scan for new PCAP files in the input directory
 1. Load previous run's state from disk (contains previously unmatched queries and metrics)
