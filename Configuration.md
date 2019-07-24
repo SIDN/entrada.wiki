@@ -51,8 +51,8 @@ ENTRADA_INPUTSTREAM_BUFFER |64 | N | Read buffer size in KB
 ENTRADA_ICMP_ENABLE | true | N | Enable ICMP processing
 ENTRADA_PCAP_ARCHIVE_MODE | archive | N | Archive mode to use: archive, delete or none
 ENTRADA_PARQUET_COMPACTION_ENABLED | true | N | Enable Parquet file compaction
-ENTRADA_PARQUET_COMPACTION_INTERVAL | 5 | N | Interval between checks if compaction is required
-ENTRADA_PARQUET_COMPACTION_AGE | 120 | N | Minimal time a partition is not written to before it can be compacted
+ENTRADA_PARQUET_COMPACTION_INTERVAL | 5 | N | Interval (minutes) between compaction checks
+ENTRADA_PARQUET_COMPACTION_AGE | 120 | N | Minimal time (minutes) a partition is not written to before it can be compacted
 
 The ENTRADA_NAMESERVERS option must contain the name server sub-directories in the input directory.  
 ENTRADA expects the input directory to contain a sub-directory for each name server. 
