@@ -6,7 +6,7 @@ The ENTRADA container should be running all the time as a server process, the bu
 
 # Processing workflow
 
-Every 60s ENTRADA will run the "processing" workflow and go through the following steps for each configured name server. 
+The Processing workflow is used to process PCAP files, every 60s ENTRADA will run this workflow and it goes through the following steps for each configured name server. 
 
 1. Scan for new PCAP files in the input directory
 1. Load previous run's state from disk (contains previously unmatched queries and metrics)
@@ -23,5 +23,8 @@ Every 60s ENTRADA will run the "processing" workflow and go through the followin
 1. Create new database partition if required  
 1. Delete the uploaded Parquet files from the local work directory
 1. Save this run's state to disk
+
+
+# Compaction workflow
 
 
