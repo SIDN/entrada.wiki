@@ -53,6 +53,8 @@ ENTRADA_PCAP_ARCHIVE_MODE | archive | N | Archive mode to use: archive, delete o
 ENTRADA_PARQUET_COMPACTION_ENABLED | true | N | Enable Parquet file compaction
 ENTRADA_PARQUET_COMPACTION_INTERVAL | 5 | N | Interval (minutes) between compaction checks
 ENTRADA_PARQUET_COMPACTION_AGE | 120 | N | Minimal time (minutes) a partition is not written to before it can be compacted
+ENTRADA_MAINTENANCE_INTERVAL | 3600 | N | Interval (minutes) between maintenance job execution
+ENTRADA_DATABASE_FILES_MAX_AGE |10 | N | Max age (days) for files in file archive database table
 
 The ENTRADA_NAMESERVERS option must contain the name server sub-directories in the input directory.  
 ENTRADA expects the input directory to contain a sub-directory for each name server. 
