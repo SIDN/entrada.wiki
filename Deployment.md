@@ -7,20 +7,6 @@ Start the container using the `docker-compose` command:
 
 ```
 
-# System Requirements
-
-## memory
-
-ENTRADA can be quite memory hungry, especially when bulk processing large pcap-files. The default memory setting for the ENTRADA Java process (inside the docker container) is 4GB, but when running in production and processing many files, a minimum of 8GB is preferred. This can be configured using the `JAVA_OPTS` variable in the compose script.  
-
-When the Docker host is running out of memory then the Docker will kill the container that is using most memory.
-This probably is the ENTRADA container and the result is an OutOfMemoryException. If this happens, add more memory for the Docker host to use.
-
-## CPU 
-
-Make sure that at least 2 cpu-cores are available.
-
-
 # Deployment steps
 
 ## H2 and AWS
