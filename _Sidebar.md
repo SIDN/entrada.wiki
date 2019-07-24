@@ -2,6 +2,8 @@
 
 * [[Home|Home]]
 
+* [[Workflow|Workflow]]
+
 * [[Upgrade|Upgrade]]
 
 * [[Deployment|Deployment]]
