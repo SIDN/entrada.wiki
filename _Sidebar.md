@@ -2,6 +2,8 @@
 
 * [[Home|Home]]
 
+* [[System requirements|System requirements]]
+
 * [[Workflow|Workflow]]
 
 * [[Upgrade|Upgrade]]
