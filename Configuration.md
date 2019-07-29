@@ -55,6 +55,7 @@ ENTRADA_PARQUET_COMPACTION_INTERVAL | 5 | N | Interval (minutes) between compact
 ENTRADA_PARQUET_COMPACTION_AGE | 120 | N | Minimal time (minutes) a partition is not written to before it can be compacted
 ENTRADA_MAINTENANCE_INTERVAL | 3600 | N | Interval (minutes) between maintenance job execution
 ENTRADA_DATABASE_FILES_MAX_AGE |10 | N | Max age (days) for files in file archive database table
+ENTRADA_ARCHIVE_FILES_MAX_AGE |3 | N | Max age (days) to keep archived pcap-files
 
 The ENTRADA_NAMESERVERS option must contain the name server sub-directories in the input directory.  
 ENTRADA expects the input directory to contain a sub-directory for each name server. 
@@ -66,6 +67,8 @@ Each name server sub-directory should use the following format `<ns>_<anycast_si
 - none: no action taken 
 
 The database partition for the current day is not compacted until the next day + `ENTRADA_PARQUET_COMPACTION_AGE`  
+
+To remove old processed pcap-files, use the `ENTRADA_ARCHIVE_FILES_MAX_AGE`. When AWS is used a Lifecycly policy will be created. When Hadoop is used, ENTRADA will scan for old files and delete these.  
   
   
 
