@@ -56,5 +56,8 @@ During the time between deleting the partition data and moving the new Parquet f
 
 # Maintenance workflow
 
-The maintenance workflow is used to cleanup the database at regular intervals, to prevent the database from getting too big.  
+The maintenance workflow is used to cleanup resources at regular intervals.
+
+1. Remove meta data about processed files from the database, to keep the database small
+2. Delete archived pcap-files from the archive location, to limit disk storage usage
 
