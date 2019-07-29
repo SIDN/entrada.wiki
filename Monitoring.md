@@ -89,10 +89,10 @@ This example is provided by nic.lv.
 set -e
 GRAPHITE_SERVER=0.0.0.0
 NAMESERVER="ns1"
-query4days="select count(distinct country) as countries from dns.queries where domainname=\"example.com\" and unixtime BETWEEN unix_timestamp(now()-interval 4 days) and unix_timestamp(now()-interval 3 days);"
-query3days="select count(distinct country) as countries from dns.queries where domainname=\"example.com\" and unixtime BETWEEN unix_timestamp(now()-interval 3 days) and unix_timestamp(now()-interval 2 days);"
-query2days="select count(distinct country) as countries from dns.queries where domainname=\"example.com\" and unixtime BETWEEN unix_timestamp(now()-interval 2 days) and unix_timestamp(now()-interval 1 days);"
-query1day="select count(distinct country) as countries from dns.queries where domainname=\"example.com\" and unixtime BETWEEN unix_timestamp(now()-interval 1 days) and unix_timestamp(now());"
+query4days="select count(distinct country) as countries from entrada.dns where domainname=\"example.com\" and unixtime BETWEEN unix_timestamp(now()-interval 4 days) and unix_timestamp(now()-interval 3 days);"
+query3days="select count(distinct country) as countries from entrada.dns where domainname=\"example.com\" and unixtime BETWEEN unix_timestamp(now()-interval 3 days) and unix_timestamp(now()-interval 2 days);"
+query2days="select count(distinct country) as countries from entrada.dns where domainname=\"example.com\" and unixtime BETWEEN unix_timestamp(now()-interval 2 days) and unix_timestamp(now()-interval 1 days);"
+query1day="select count(distinct country) as countries from entrada.dns where domainname=\"example.com\" and unixtime BETWEEN unix_timestamp(now()-interval 1 days) and unix_timestamp(now());"
 
 impala-shell -B -q "$query4days" -o output.txt
 day4=$(cat output.txt)
@@ -105,6 +105,9 @@ day2=$(cat output.txt)
 
 impala-shell -B -q "$query1day" -o output.txt
 day1=$(cat output.txt)
+
+# this is the current timestamp, if the timestamp of the packet is needed,
+# change the sql-query above to create a correct graphite [line format](https://graphite.readthedocs.io/en/latest/feeding-carbon.html#the-plaintext-protocol) using SQL
 
 timestamp=$(date +%s)
 
