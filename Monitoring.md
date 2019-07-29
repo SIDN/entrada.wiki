@@ -107,7 +107,8 @@ impala-shell -B -q "$query1day" -o output.txt
 day1=$(cat output.txt)
 
 # this is the current timestamp, if the timestamp of the packet is needed,
-# change the sql-query above to create a correct graphite [line format](https://graphite.readthedocs.io/en/latest/feeding-carbon.html#the-plaintext-protocol) using SQL
+# change the sql-query above to create a correct graphite line format using SQL
+# see: https://graphite.readthedocs.io/en/latest/feeding-carbon.html#the-plaintext-protocol
 
 timestamp=$(date +%s)
 
