@@ -58,6 +58,7 @@ During the time between deleting the partition data and moving the new Parquet f
 
 The maintenance workflow is used to cleanup resources at regular intervals.
 
-1. Remove meta data about processed files from the database, to keep the database small
-2. Delete archived pcap-files from the archive location, to limit disk storage usage
+- Remove meta data about processed files from the database, entries referencing pcap-files older than x days
+are delete from the database table. This keeps the number of rows in the database table low and increases performance.  
+- Delete archived pcap-files from the archive location, files that have been processed more than x days ago are deleted.
 
