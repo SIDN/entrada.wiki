@@ -94,11 +94,8 @@ The table below contains all available columns, the protocol indicates the netwo
 | prot  | IP | request    | protocol, 6(TCP) or 17(UDP) |
 | srcp  | UDP/TCP | request | source port |
 | dstp  | UDP/TCP | request  | destination port |
-| udp\_sum  | UDP | request | checksum for the UDP request |
-| dns\_len  | DNS | request  | length dns request excluding ip/tcp/udp headers |
-| dns\_res\_len  | DNS | response  | length dns response excluding ip/tcp/udp headers |
-| len  | DNS/UDP/TCP | request  | length of the request packet including all headers |
-| res\_len  | DNS/UDP/TCP | response  | length of the response packet including all headers |
+| req\_len  | DNS| response  | length of the DNS request message|
+| res\_len  | DNS| response  | length of the DNS response message|
 | aa   | DNS | response header  | Authoritative Answer  |
 | tc   | DNS | response header  | Truncation  |
 | rd   | DNS | request header  | Recursion Desired    |
@@ -127,7 +124,6 @@ The table below contains all available columns, the protocol indicates the netwo
 | resp\_frag   | IP | request    | the number of IP packet fragments required for the DNS response    |  
 | proc\_time   | - | META    |the number microseconds between the request and the response    |
 | server\_location | META  |request  | location of the anycast node, only if anycast encoding is used for the file input directory  |
-| query\_ts  | DNS | request timestamp   | request timestamp  |  
 | edns_padding   | DNS | request    |  Is EDNS0 Padding used |   
 | pcap\_file   | DNS | request    | Name of the input pcap file  |   
 | edns\_keytag\_count   | DNS | request    | number of EDNS0 keytags found  |   
@@ -137,8 +133,6 @@ The table below contains all available columns, the protocol indicates the netwo
 | q\_ad  | DNS | request    | AD flag from request header  |  
 | q\_rcode  | DNS | request    |  RCODE flag from request header |  
 | pub_resolver   | DNS | request    | Public resolver used e.g. Google, OpenDNS ... |   
-| req_len   | DNS |  request  | Request bytes |   
-| res_len   | DNS |  response   | Response bytes  |   
 | tcp_hs_rtt   | TCP |  META   | RTT of TCP handshake |   
 | tcp_pk_rtt   | TCP |  META   |  RTT of TCP packet |   
 | year   | META | request    | year part of timestamp   |   
@@ -214,7 +208,6 @@ Data in column names starting with "orig_" is extracted from the payload of ICMP
 | orig\_dns\_labels   | DNS | META | see DNS table above        |   
 | server\_location | META  |request  | location of the anycast node, only if anycast encoding is used for the file input directory  |
 | pcap\_file   | DNS | request    |name of the input pcap file  |   
-| query\_ts  | DNS | request timestamp   | packet timestamp  |  
 | ip_pub_resolver   | DNS | request    | public resolver used e.g. Google, OpenDNS ... |   
 | year   | META | query    | year part of timestamp   |   
 | month   | META | query    | month part of timestamp   |   
