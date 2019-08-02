@@ -1,7 +1,8 @@
 A RESTful API is available
 
+# Status
 
-# GET /api/v2/status/
+## GET /api/v2/status/
 Use this endpoint to see the current `enabled` status and the status of the following components
 - PCAP processing
 - Compaction
