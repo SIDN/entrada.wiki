@@ -12,6 +12,8 @@
 
 * [[Configuration|Configuration]]
 
+* [[API|API]]
+
 * [[Capture data|Capture data]]
 
 * [[Data model|Data model]]
